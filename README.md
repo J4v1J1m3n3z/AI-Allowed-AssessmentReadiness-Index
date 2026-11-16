@@ -5,7 +5,9 @@
 **Research lead:** Sam Abramovich, University at Buffalo
 **Date created:** August 2026
 **Last updated:** October 2026 (A3I_Record_Keeper_ver0.4)
-**Status:** 🚧 Phase 2 — Data reconnaissance (Texas STAAR pilot). A3I_Record_Keeper_ver0.4 complete; 4 of 15 pilot records still open (see [Quality assurance](#-quality-assurance)).
+**Status:** 🚧 Phase 2 — Data reconnaissance (Texas STAAR pilot). A3I_Record_Keeper_ver0.4 complete; All 15 inventory records are marked Not Reviewed. (see [Quality assurance](#-quality-assurance)).
+**Current:** A3I_Record_Keeper_ver0.4
+**Prior:** A3I_Record_Keeper_ver0.3
 
 ## 📝 Description
 
