@@ -61,9 +61,9 @@ A resource is included if it is published by the state agency or its official te
   * `Contains_Scoring_Criteria`: Does it give rubric or scoring criteria for written responses?
 
   Each takes Y / N / Unknown.
-* 📝 **Item_Text_Coverage** (None / Partial / Full / Unknown) records how much item content the resource reproduces *as students see it*. Explanations or paraphrases of an item don't count, even if they quote a phrase. Partial means some items are reproduced in full and others not at all, and the **Notes** say which.
+* 📝 **Item_Text_Coverage** (None / Partial / Full / Unknown) records how much item content the resource reproduces *as students see it*. Explanations or paraphrases of an item don't count, even if they quote a phrase.
   * *None*: no original question content is reproduced.
-  * *Partial*: some original question content is reproduced, but one or more questions covered by the resource lack a complete prompt, response options, or required visual content.
+  * *Partial*: some original question content is reproduced, but one or more questions covered by the resource lack a complete prompt, response options, or required visual content. 
   * *Full*: all questions covered by the resource include their complete prompts, response options where applicable, and required visual content.
   * *Unknown*: not yet established. Explanations or inferred wording do not count as original question content.
   
