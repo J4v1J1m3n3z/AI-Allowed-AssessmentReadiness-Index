@@ -1,0 +1,27 @@
+Progress Log
+Created: 2026-11-05
+
+Time spent: 5 hrs 45 mins
+Questions captured and checked: 10
+Questions captured but not checked: 0
+Questions blocked: 0
+
+Missing components or access errors, by question number: Question source URL are blocked. See Q_Error_URL in Item_Image. This shows up trying to use the link of any question.
+Tasks from these directions not completed: Algebra I item-count discrepancy
+
+https://tea.texas.gov/data-reports/staar/staar-released-test-questions 
+
+_____________________________________________________________________________________________
+
+Created: 2026-12-07
+
+Time spent: 6 hrs
+Questions captured and checked: 10
+Questions captured but not checked: 10
+Question blocked: 0
+
+Missing components or access errors, by question number: None
+
+Fixes: Question source URL are switched to copy and paste to bypass the errors.
+
+Tasks from these directions not completed:
